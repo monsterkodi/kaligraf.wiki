@@ -2,5 +2,7 @@
 ![pentagon](https://github.com/monsterkodi/kaligraf/blob/master/svg/test/pentagon.svg)
 ![sirpinsky](https://github.com/monsterkodi/kaligraf/blob/master/svg/test/sirpinsky.svg)
 ![ball](https://github.com/monsterkodi/kaligraf/blob/master/svg/test/ball.svg)
+![flower](https://github.com/monsterkodi/kaligraf/blob/master/svg/test/flower.svg)
+![fliver](https://github.com/monsterkodi/kaligraf/blob/master/svg/test/fliver.svg)
 ![locks](https://github.com/monsterkodi/kaligraf/blob/master/svg/test/locks.svg)
 ![eagle](https://github.com/monsterkodi/kaligraf/blob/master/svg/test/eagle.svg)
